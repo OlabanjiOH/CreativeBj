@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CreativeBJ | Website under maintenance</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:clamp(24px,6vw,80px);background:radial-gradient(circle at 85% 15%,#12306b 0,#07122b 40%,#020409 80%);color:#f5f7fc;font-family:Sora,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+.brand{font-weight:700;font-size:1.25rem}
+main{max-width:760px}
+h1{font-size:clamp(2.25rem,7vw,4.75rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:24px}
+p{max-width:52ch;color:#c3cce0}
+.bar{height:4px;width:min(320px,100%);background:#1b2a4d;margin:36px 0;overflow:hidden}
+.bar span{display:block;height:100%;width:40%;background:#e8b93c;animation:slide 2.4s ease-in-out infinite alternate}
+@keyframes slide{to{transform:translateX(150%)}}
+@media (prefers-reduced-motion:reduce){.bar span{animation:none}}
+a{display:inline-block;margin-top:16px;padding:14px 22px;background:#e8b93c;color:#07122b;font-weight:600;text-decoration:none;border-radius:6px;overflow-wrap:anywhere;max-width:100%}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+footer{font-size:.875rem;color:#8c98b3}
+</style>
+</head>
+<body>
+<div class="brand">CreativeBJ</div>
+<main>
+<h1>Our website is under maintenance.</h1>
+<p>We are making some improvements and will be back soon.</p>
+<div class="bar" aria-hidden="true"><span></span></div>
+<p>In the meantime, please direct all enquiries to:</p>
+<a href="mailto:oladegaolabanji@gmail.com">oladegaolabanji@gmail.com</a>
+</main>
+<footer>Thank you for your patience.</footer>
+</body>
+</html>
